@@ -1,11 +1,9 @@
-# mGBA Debug Print
-
 mGBA contains logging utilities available from within a GBA ROM.    
 The official mGBA C implementation is available in the [mGBA GitHub](https://github.com/mgba-emu/mgba/tree/master/opt/libgba).
 
 gba++ provides a C++ style string buffer implementation of mGBA's printing functions, this allows for C++ style string stream functions to be used.
 
-## API Definition
+# API Definition
 
 ```cpp
 namespace mgba {
@@ -27,7 +25,9 @@ namespace mgba {
 ```
 Reference for [std::stringbuf](https://en.cppreference.com/w/cpp/io/basic_stringbuf).
 
-## Example
+# Examples
+
+## Basic "Hello, world!"
 
 ```cpp
 #include <gba/gba.hpp>
@@ -44,7 +44,7 @@ int main( int argc, char * argv[] ) {
 }
 ```
 
-### With exceptions
+## With exceptions
 
 ```cpp
 #include <gba/gba.hpp>
@@ -67,7 +67,7 @@ int main( int argc, char * argv[] ) {
 }
 ```
 
-### Logging fatal exceptions
+## Logging fatal exceptions
 
 Unlike the other logging types, log_fatal will stop mGBA from executing and will display a message.    
 This makes it ideal for reporting fatal runtime exceptions that should not continue execution.
