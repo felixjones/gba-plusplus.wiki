@@ -40,9 +40,9 @@ using namespace gba;
 using namespace agbagbi;
 
 int main() {
-    std::array<char, 256> fiberStack;
+    std::array<char, 256> fiberStack {};
 
-    auto myFiber = fiber( stack_t { .ss_sp = fiberStack.data(), .ss_size = fiberStack.size() }, [&]( auto& yield ) {
+    auto myFiber = fiber( stack_t { .ss_sp = fiberStack.data(), .ss_size = fiberStack.size() }, []( auto& yield ) {
         // Do some stuff
         yield();
         // Do some more stuff
