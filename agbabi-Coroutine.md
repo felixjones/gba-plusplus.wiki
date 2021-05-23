@@ -205,7 +205,7 @@ C++20 introduces stackless coroutines at a language level. Mechanically, these a
 
 gba-plusplus coroutines are stackful, these are much more flexible at the cost of memory consumption and time spent context switching. There's additional benefits too, in particular the amount of code required to get started.
 
-# Moveable coroutines
+# Movable coroutines
 
 gba-plusplus's agbabi coroutines are moveable, which makes them rather powerful. A coroutine can begin, yield, be moved into a vector with other coroutines, and the stack moved into temporary ewram storage until the coroutine is needed once more. The only major care to be taken here is that the shared iwram stack space for all coroutines must not move.
 
