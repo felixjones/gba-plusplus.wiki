@@ -37,7 +37,7 @@ namespace gba::agbabi {
 #include <gba/ext/agbabi.hpp>
 
 using namespace gba;
-using namespace agbagbi;
+using namespace agbabi;
 
 int main() {
     std::array<char, 256> fiberStack {};
