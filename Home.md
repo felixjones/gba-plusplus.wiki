@@ -5,7 +5,7 @@ Basic example.
 
 using namespace gba;
 
-using video_memory_type = std::array<std::array<uint16, 240>, 160>;
+using video_memory_type = std::array<std::array<uint16, 160>, 240>;
 
 static auto& video_memory = *reinterpret_cast<video_memory_type *>( 0x06000000 );
 
